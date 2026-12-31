@@ -1,0 +1,24 @@
+name: "问题反馈 / Bug report"
+description: "只用虚构演练材料复现。Do not upload real documents, credentials, or logs."
+body:
+  - type: markdown
+    attributes:
+      value: "请不要粘贴专用配置、原始日志、路径、真实截图或业务文件。安全问题请先阅读 SECURITY.md。"
+  - type: input
+    id: version
+    attributes:
+      label: "版本、macOS、芯片 / Version, OS, architecture"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "演练复现步骤 / Synthetic reproduction only"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "预期和实际结果 / Expected vs actual"
+    validations:
+      required: true

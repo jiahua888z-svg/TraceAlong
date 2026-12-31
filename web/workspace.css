@@ -1,0 +1,367 @@
+#side {
+  padding-top: 18px;
+  padding-bottom: 16px;
+}
+#side .brand {
+  margin-bottom: 20px;
+}
+#side .cap {
+  margin-top: 15px;
+  margin-bottom: 9px;
+}
+#side .menu {
+  height: 40px;
+  margin-bottom: 3px;
+}
+#side .sidefoot {
+  padding-top: 16px;
+}
+#side .sidefoot .menu:last-child {
+  margin-top: 10px;
+}
+#app.compact .menu {
+  width: 48px;
+}
+#app.compact .sidefoot .menu {
+  padding: 0;
+  justify-content: center;
+}
+#view[data-page='history'] {
+  overflow: hidden;
+}
+.tab {
+  font-size: 14px;
+  white-space: nowrap;
+}
+.picker {
+  color: #343029;
+  background: #f6f1e9;
+  border: 1px solid var(--ln);
+  border-radius: 7px;
+  font: inherit;
+  max-width: clamp(145px, 17vw, 320px);
+  padding: 5px 9px;
+}
+.workspace {
+  width: 100%;
+  max-width: 1240px;
+  padding: 25px var(--pad) 60px;
+  margin: auto;
+}
+.w-title {
+  border-bottom: 1px solid var(--ln);
+  padding: 6px 0 24px;
+  margin-bottom: 24px;
+  gap: 24px;
+}
+.w-title h1 {
+  font: 650 33px/1.5 var(--song);
+  letter-spacing: 0.03em;
+}
+.w-title p,
+.witem small,
+.journal .meta {
+  color: #766e63;
+  font-size: 14px;
+}
+.w-title p {
+  margin-top: 6px;
+  max-width: 570px;
+}
+.w-title .flex,
+.witem .flex {
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+.witem button,
+.w-title button,
+.quick button {
+  white-space: nowrap;
+}
+.wgroup {
+  margin: 20px 0 36px;
+}
+.wgroup > h3 {
+  font: 630 21px/1.4 var(--song);
+  margin-bottom: 15px;
+}
+.witem,
+.example-block {
+  padding: 20px 22px;
+  background: #faf6ee;
+  border: 1px solid var(--ln);
+  border-radius: 13px;
+  overflow-wrap: anywhere;
+  margin-bottom: 16px;
+}
+.witem b {
+  font-weight: 560;
+  font-size: 17px;
+}
+.witem p,
+.sharebox p,
+.journal p,
+.manual p,
+.shotrow,
+.relrow,
+.hint {
+  overflow-wrap: anywhere;
+}
+.witem p,
+.sharebox p,
+.journal p {
+  margin: 7px 0;
+  white-space: pre-wrap;
+}
+.witem .bodytext {
+  margin: 12px 0;
+}
+.witem .flex {
+  gap: 15px;
+}
+.quick {
+  gap: 24px;
+  flex-wrap: wrap;
+  margin: 15px 0 24px;
+}
+.paper > .quick {
+  gap: 16px;
+}
+.receipts {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  margin-top: 15px;
+}
+.receipts p {
+  font-size: 14px;
+}
+.sharebox,
+.callout {
+  background: #f7eee3;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 14px;
+  margin: 14px 0;
+  overflow-wrap: anywhere;
+}
+.sharebox {
+  max-height: 30vh;
+  overflow: auto;
+}
+summary {
+  cursor: pointer;
+  color: var(--ink);
+}
+.sharebox summary,
+.witem summary {
+  font-weight: 530;
+  margin-top: 8px;
+}
+.witem summary {
+  font-size: 14px;
+}
+.shotrow,
+.journal,
+.relrow {
+  border-bottom: 1px solid var(--ln);
+  padding: 12px 0;
+}
+.shotrow {
+  font-size: 14px;
+}
+.detailbar {
+  margin-bottom: 4px;
+}
+.journal {
+  font-size: 15px;
+  padding: 18px 0;
+}
+.journal:last-of-type {
+  border-bottom: 0;
+}
+.relrow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 20px minmax(0, 1fr) 65px;
+  align-items: center;
+  gap: 9px;
+}
+.relrow small {
+  color: var(--mut);
+}
+.relrow .iconbtn {
+  margin-left: auto;
+}
+.relrow .minor {
+  padding: 0 10px;
+}
+.field select,
+.relrow select {
+  border: 1px solid var(--ln);
+  background: #fffefa;
+  color: var(--ink);
+  padding: 9px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  width: 100%;
+  min-width: 0;
+}
+.field select {
+  display: block;
+  margin-top: 7px;
+}
+.field {
+  overflow-wrap: anywhere;
+}
+.confirm {
+  margin-top: 14px;
+}
+.codebox {
+  height: 198px;
+  font:
+    13px/1.7 Menlo,
+    monospace;
+  letter-spacing: 0;
+}
+.example-block {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 36px;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(20px, 3vw, 45px);
+}
+.example-block h2 {
+  font: 650 24px/1.5 var(--song);
+  margin: 13px 0;
+}
+.example-block p {
+  line-height: 1.8;
+  max-width: 540px;
+  color: #5f584b;
+}
+.example-block .art {
+  flex: 0 0 29%;
+  aspect-ratio: 1.48;
+  border-radius: 6px;
+}
+.example-block button {
+  margin-top: 22px;
+}
+#config {
+  overflow-wrap: anywhere;
+}
+.workspace button:disabled {
+  cursor: default;
+}
+.crumb {
+  min-width: 0;
+}
+.tools {
+  flex-shrink: 0;
+}
+dialog h2 {
+  overflow-wrap: anywhere;
+}
+.paper .tabs {
+  gap: 23px;
+}
+.paper .hint {
+  white-space: pre-wrap;
+}
+.busy #panel:after {
+  content: '正在处理…';
+  position: sticky;
+  bottom: 0;
+  padding: 6px 12px;
+  display: block;
+  text-align: right;
+  color: var(--red);
+  background: var(--paper);
+}
+#picked .cut,
+#prev .cut,
+#panel .fileline .cut {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.status {
+  flex-shrink: 0;
+}
+@media (max-height: 838px) {
+  #side {
+    padding-top: 12px;
+    padding-bottom: 9px;
+  }
+  #side .brand {
+    margin-bottom: 12px;
+  }
+  #side .menu {
+    height: 36px;
+    margin-bottom: 2px;
+  }
+  #side .cap {
+    margin: 11px 13px 6px;
+  }
+  #side .sidefoot {
+    padding-top: 8px;
+  }
+  #side .sidefoot .menu:last-child {
+    margin-top: 6px;
+  }
+}
+@media (max-width: 1190px) {
+  .workspace {
+    padding-left: 26px;
+    padding-right: 26px;
+  }
+  .w-title h1 {
+    font-size: 29px;
+  }
+  .paper .tabs {
+    gap: 15px;
+  }
+  .tools {
+    gap: 8px;
+  }
+  .crumb {
+    gap: 8px;
+  }
+  .crumb span {
+    max-width: 148px;
+  }
+  .searchbtn {
+    width: 170px;
+  }
+  .witem b {
+    font-size: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
+.searchbtn {
+  white-space: nowrap;
+  gap: 7px;
+  width: 195px;
+}
+.crumb > .badge {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.crumb > .picker {
+  min-width: 92px;
+}
+@media (max-width: 1190px) {
+  .searchbtn {
+    width: 172px;
+    font-size: 13px;
+    gap: 6px;
+  }
+  .searchbtn small {
+    font-size: 11px;
+  }
+}
